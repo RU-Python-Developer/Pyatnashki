@@ -1,34 +1,31 @@
 package com.friend.pyatnashki
 
-import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
-import android.widget.TextView
-import com.friend.pyatnashki.databinding.ActivityMainBinding
+import android.widget.Button
+import androidx.appcompat.app.AppCompatActivity
 
 class MainActivity : AppCompatActivity() {
 
-    private lateinit var binding: ActivityMainBinding
+    private lateinit var gameField: GameFieldView
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
 
-        binding = ActivityMainBinding.inflate(layoutInflater)
-        setContentView(binding.root)
+        val startButton: Button = findViewById(R.id.startButton)
+        gameField = findViewById(R.id.gameField)
 
-        // Example of a call to a native method
-        binding.sampleText.text = stringFromJNI()
+        startButton.setOnClickListener {
+            // Логируем нажатие
+            android.util.Log.i("Pyatnashki", "Start button pressed")
+
+            // Можно вызвать функцию, которая "запускает игру"
+            startGame()
+        }
     }
 
-    /**
-     * A native method that is implemented by the 'pyatnashki' native library,
-     * which is packaged with this application.
-     */
-    external fun stringFromJNI(): String
-
-    companion object {
-        // Used to load the 'pyatnashki' library on application startup.
-        init {
-            System.loadLibrary("pyatnashki")
-        }
+    private fun startGame() {
+        // Сейчас просто перерисуем поле
+        gameField.invalidate()
     }
 }
