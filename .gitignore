@@ -1,0 +1,107 @@
+#*.iml
+#.gradle
+#/local.properties
+#/.idea/caches
+#/.idea/libraries
+#/.idea/modules.xml
+#/.idea/workspace.xml
+#/.idea/navEditor.xml
+#/.idea/assetWizardSettings.xml
+#.DS_Store
+#/build
+#/captures
+#.externalNativeBuild
+#.cxx
+#local.properties
+
+############################
+# Android / Gradle
+############################
+.gradle/
+build/
+**/build/
+
+local.properties
+*.iml
+.idea/
+.idea/**
+
+############################
+# Android Studio
+############################
+.externalNativeBuild/
+.cxx/
+
+############################
+# APK / AAB
+############################
+*.apk
+*.aab
+
+############################
+# NDK / Native build
+############################
+obj/
+libs/
+**/obj/
+**/libs/
+
+############################
+# CMake
+############################
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+############################
+# Visual Studio (если открываешь NDK проект в VS)
+############################
+.vs/
+*.vcxproj*
+*.sln
+*.user
+*.log
+*.tlog
+*.ipch
+*.db
+*.opendb
+
+############################
+# Windows
+############################
+Thumbs.db
+desktop.ini
+
+############################
+# macOS
+############################
+.DS_Store
+
+############################
+# Linux
+############################
+*~
+
+############################
+# Logs
+############################
+*.log
+
+############################
+# Compiled native artifacts
+############################
+*.so
+*.a
+*.o
+
+############################
+# Vulkan / SPIR-V
+############################
+*.spv
+
+############################
+# Temporary files
+############################
+tmp/
+temp/
+
